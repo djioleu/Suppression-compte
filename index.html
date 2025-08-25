@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Suppression de compte – Bitmarkers.Aladjidodo</title>
+  <meta name="description" content="Demander la suppression de votre compte et de vos données pour l'application Bitmarkers.Aladjidodo." />
+  <style>
+    :root{--fg:#0f172a;--muted:#475569;--bg:#f8fafc;--card:#ffffff;--accent:#2563eb;--ok:#16a34a;--warn:#ca8a04;--err:#dc2626}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Inter,Arial,sans-serif;color:var(--fg);background:linear-gradient(180deg,#eef2ff,#f8fafc)}
+    header{padding:32px 16px;text-align:center}
+    .wrap{max-width:880px;margin:0 auto;padding:0 16px 48px}
+    .card{background:var(--card);border:1px solid #e2e8f0;border-radius:16px;box-shadow:0 6px 24px rgba(2,6,23,.06);padding:20px;margin-bottom:24px}
+    h1{font-size:clamp(22px,3.2vw,34px);margin:6px 0 14px}
+    h2{font-size:clamp(18px,2.4vw,24px);margin:18px 0 8px}
+    p,li{line-height:1.6;color:var(--muted)}
+    label{display:block;font-weight:600;margin:12px 0 6px}
+    input,textarea,select{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:12px;background:#fff;font:inherit}
+    textarea{min-height:120px}
+    .row{display:flex;gap:8px;flex-wrap:wrap}
+    .row>label{flex:1}
+    .hint{font-size:12px;color:#6b7280}
+    .btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:12px;padding:12px 16px;background:var(--accent);color:#fff;font-weight:700;cursor:pointer}
+    .btn:disabled{opacity:.6;cursor:not-allowed}
+    .note{font-size:13px;color:#475569}
+    .ok{color:var(--ok)}.warn{color:var(--warn)}.err{color:var(--err)}
+    footer{padding:24px 16px;text-align:center;color:#64748b}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Suppression de compte / Account Deletion – Bitmarkers.Aladjidodo</h1>
+      <p>Conformément aux règles de Google Play et aux lois sur la protection des données, vous pouvez initier ici la suppression de votre compte et des données associées à l'application Bitmarkers.Aladjidodo sans réinstaller l'application.</p>
+      <p>In compliance with Google Play policies and data protection laws, you can request here the deletion of your Bitmarkers.Aladjidodo account and associated data without reinstalling the application.</p>
+    </div>
+  </header>  <main class="wrap">
+    <section class="card">
+      <h2>Formulaire de demande / Request Form</h2>
+      <p>Remplissez le formulaire ci-dessous pour demander la suppression de votre compte.</p>
+      <p>Please complete the form below to request the deletion of your account.</p>
+      <form id="deleteForm">
+        <label>Email du compte / Account email <span class="hint">(obligatoire / required)</span>
+          <input type="email" name="email" required placeholder="vous@exemple.com / you@example.com" />
+        </label>
+        <div class="row">
+          <label>Identifiant utilisateur (UID) / N° de téléphone<br/>User ID (UID) / Phone number
+            <input type="text" name="uid" placeholder="UID Firestore / +237… / other ID" />
+          </label>
+          <label>Pays / Country
+            <input type="text" name="country" placeholder="Ex : Cameroun / e.g.: Cameroon" />
+          </label>
+        </div>
+        <label>Type de demande / Request type
+          <select name="type">
+            <option value="account+data" selected>Suppression du compte et des données / Delete account and all data</option>
+            <option value="data-only">Suppression de certaines données / Delete specific data</option>
+            <option value="info">Demande d'information / Information request</option>
+          </select>
+        </label>
+        <label>Détails supplémentaires / Additional details
+          <textarea name="details" placeholder="Aidez-nous à retrouver votre compte / Help us identify your account"></textarea>
+        </label>
+        <label>
+          <input type="checkbox" required name="confirm" />
+          Je comprends que la suppression du compte est définitive et irréversible.
+          <br/>I understand that account deletion is final and irreversible.
+        </label>
+        <button class="btn" type="submit" id="submitBtn">Envoyer la demande / Submit request</button>
+        <p class="hint">Si le bouton ne fonctionne pas, écrivez-nous à <a id="mailtoLink" href="#">brehmedjioleu@gmail.com</a>.<br/>If the button does not work, contact us directly at <a id="mailtoLink2" href="#">brehmedjioleu@gmail.com</a>.</p>
+      </form>
+      <p id="status" class="note"></p>
+    </section><section class="card">
+  <h2>Ce qui sera supprimé / What will be deleted</h2>
+  <ul>
+    <li>Profil du compte et informations d'authentification.<br/>Account profile and authentication information.</li>
+    <li>Données d'utilisation associées à Bitmarkers.Aladjidodo (historique, préférences, contenus).<br/>Usage data linked to Bitmarkers.Aladjidodo (history, preferences, content).</li>
+  </ul>
+
+  <h2>Ce qui peut être conservé / What may be retained</h2>
+  <p class="warn">Certaines données peuvent être conservées pour obligations légales, sécurité ou fraude (facturation, litiges).<br/>Some data may be retained for legal, security, or fraud purposes (billing, disputes).</p>
+
+  <h2>Délai de traitement / Processing time</h2>
+  <p>Accusé de réception sous 72 heures. Suppression complète en 30 jours maximum (sauf obligations légales).<br/>Acknowledgment within 72 hours. Complete deletion within 30 days (unless legal obligations apply).</p>
+
+  <h2>Vérification d'identité / Identity verification</h2>
+  <p>Nous pouvons demander une confirmation par email, téléphone ou autre preuve liée au compte.<br/>We may ask for confirmation via email, phone, or other account-related proof.</p>
+
+  <h2>Contact</h2>
+  <p>Support : <a href="mailto:brehmedjioleu@gmail.com">brehmedjioleu@gmail.com</a> — Développeur : Bitmarkers.Aladjidodo<br/>Support : <a href="mailto:brehmedjioleu@gmail.com">brehmedjioleu@gmail.com</a> — Developer : Bitmarkers.Aladjidodo</p>
+  <p class="hint">Version : 1.0 • Dernière mise à jour : 2025-08-25</p>
+</section>
+
+  </main>  <footer>
+    <p>© 2025 Bitmarkers.Aladjidodo • Cette page respecte la politique Google Play sur la suppression de compte. / This page complies with Google Play account deletion policy.</p>
+  </footer>  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>  <script>
+    (function() { emailjs.init("N87jjfYzkeaFUjn2r"); })();
+
+    const deleteForm = document.getElementById('deleteForm');
+    const statusEl = document.getElementById('status');
+    const submitBtn = document.getElementById('submitBtn');
+
+    deleteForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      submitBtn.disabled = true;
+
+      const formData = {
+        email: deleteForm.email.value,
+        uid: deleteForm.uid.value || '-',
+        country: deleteForm.country.value || '-',
+        type: deleteForm.type.value,
+        details: deleteForm.details.value || '-',
+        confirm: deleteForm.confirm.checked ? 'Oui/Yes' : 'Non/No'
+      };
+
+      emailjs.send('service_pb516ep', 'template_6c99q6z', formData)
+        .then(function(response){
+          statusEl.textContent = 'Votre demande a été envoyée avec succès ! / Your request has been successfully sent!';
+          statusEl.className = 'note ok';
+          submitBtn.disabled = false;
+          deleteForm.reset();
+        }, function(error){
+          statusEl.textContent = 'Une erreur est survenue. / An error occurred.';
+          statusEl.className = 'note err';
+          submitBtn.disabled = false;
+        });
+    });
+
+    document.getElementById('mailtoLink').href = 'mailto:brehmedjioleu@gmail.com';
+    document.getElementById('mailtoLink2').href = 'mailto:brehmedjioleu@gmail.com';
+  </script></body>
+</html>
